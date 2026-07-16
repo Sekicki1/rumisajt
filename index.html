@@ -677,13 +677,13 @@ const HERO_SYMBOLS = [
   { glyph: '11', top: '70%', left: '30%', size: 22 }
 ];
 
-const BG_GLYPHS = ['7', '3', '9', '11', '\u221E', '\u2609', '1', '22', '5', '\u2605', '4', '8', '6', '2', '\u25C7', '13'];
+const BG_GLYPHS = ['4', '8', '\u2609', '17', '2', '\u221E', '15', '6', '1', '23', '\u2605', '9', '20', '\u25C7', '5', '12'];
 
 const BG_SYMBOLS = BG_GLYPHS.map((glyph, i) => {
-  const left = (i * 6.4 + (i % 3) * 4) % 100;
-  const duration = 14 + (i % 5) * 4;
-  const delay = -(i * 3.7);
-  const size = 18 + (i % 4) * 8;
+  const left = (i * 9.1 + (i % 4) * 5) % 100;
+  const duration = 12 + (i % 6) * 3.5;
+  const delay = -(i * 2.9);
+  const size = 16 + (i % 5) * 7;
   return {
     glyph,
     style: 'position:absolute;top:0;left:' + left + '%;font-family:var(--font-heading);font-size:' + size + 'px;color:#f6d576;' +
@@ -691,14 +691,14 @@ const BG_SYMBOLS = BG_GLYPHS.map((glyph, i) => {
   };
 });
 
-const FADE_GLYPHS = ['07.03', '14.11', '29.06', '02.09', '19', '23.05', '01.12', '17', '9', '05.08', '21.04', '3', '11.10', '28'];
+const FADE_GLYPHS = ['16.02', '30.09', '04.07', '22.11', '8', '13.03', '27.08', '21', '5', '09.04', '18.12', '2', '01.06', '14'];
 
 const FADE_SYMBOLS = FADE_GLYPHS.map((glyph, i) => {
-  const top = (i * 7.3 + (i % 4) * 11) % 92;
-  const left = (i * 13.1 + (i % 5) * 9) % 90;
-  const duration = 6 + (i % 5) * 2;
-  const delay = -(i * 2.3);
-  const size = 16 + (i % 3) * 6;
+  const top = (i * 11.7 + (i % 3) * 9) % 92;
+  const left = (i * 8.6 + (i % 6) * 7) % 90;
+  const duration = 5 + (i % 6) * 1.8;
+  const delay = -(i * 1.9);
+  const size = 15 + (i % 4) * 5;
   return {
     glyph,
     style: 'position:absolute;top:' + top + '%;left:' + left + '%;font-family:var(--font-heading);font-size:' + size + 'px;color:#f6d576;opacity:0;' +
