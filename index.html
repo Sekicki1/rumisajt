@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140"><rect width="200" height="140" fill="#161826"/><circle cx="60" cy="70" r="26" fill="#f6d576"/><text x="60" y="79" font-size="28" text-anchor="middle" fill="#241705" font-family="sans-serif">7</text><text x="120" y="76" font-size="18" fill="#e9e9ed" font-family="sans-serif">Руми</text></svg></template>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/nocturne-41136174-fb9f-48f8-ac09-f86cfb60644e/styles.css">
+  <script src="_ds/nocturne-41136174-fb9f-48f8-ac09-f86cfb60644e/_ds_bundle.js"></script>
+  <style>
+    body { margin: 0; background: var(--color-bg); }
+    a { color: var(--color-accent-300); text-decoration: none; }
+    a:hover { color: var(--color-accent); }
+    ::selection { background: var(--color-accent-700); }
+    .rml-p { max-width: 65ch; color: var(--color-neutral-200); font-size: 18px; line-height: 1.65; }
+    .rml-lang-btn { border: 1px solid var(--color-neutral-700); background: transparent; color: var(--color-neutral-300); font-family: var(--font-body); font-size: 13px; padding: 6px 10px; border-radius: var(--radius-sm, 6px); cursor: pointer; }
+    .rml-lang-btn:hover { border-color: var(--color-accent-500); color: var(--color-text); }
+    .rml-lang-btn[data-active="true"] { border-color: var(--color-accent); color: var(--color-accent-100); background: color-mix(in oklab, var(--color-accent) 14%, transparent); }
+    @keyframes rml-cta-pop {
+      0% { opacity: 0; transform: scale(0.6); }
+      60% { opacity: 1; transform: scale(1.08); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    .rml-cta-btn { animation: rml-cta-pop 0.6s cubic-bezier(.34,1.56,.64,1) both; }
+    @keyframes rml-pulse-glow {
+      0%, 100% { box-shadow: 0 0 24px 4px rgba(246,213,118,0.55), 0 0 60px 10px rgba(201,146,47,0.3); }
+      50% { box-shadow: 0 0 34px 10px rgba(246,213,118,0.8), 0 0 80px 20px rgba(201,146,47,0.45); }
+    }
+    .rml-pulse-btn { animation: rml-pulse-glow 2.2s ease-in-out infinite; }
+    @keyframes rml-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+    .rml-img-float { animation: rml-float 4.5s ease-in-out infinite; box-shadow: 0 0 50px 12px rgba(246,213,118,0.28), 0 0 90px 24px rgba(201,146,47,0.16); }
+    .rml-avatar-float { animation: rml-float 3.6s ease-in-out infinite; box-shadow: 0 0 18px 5px rgba(246,213,118,0.4); border-radius: 50%; }
+    @keyframes rml-marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    .rml-marquee-track { animation: rml-marquee 42s linear infinite; }
+    .rml-marquee:hover .rml-marquee-track { animation-play-state: paused; }
+    @keyframes rml-fall { from { transform: translateY(-10vh) rotate(0deg); } to { transform: translateY(110vh) rotate(360deg); } }
+    @keyframes rml-fade { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
+    .rml-hamburger { display: none; }
+    @media (max-width: 1024px) {
+      .rml-hide-mobile { display: none !important; }
+      .rml-hamburger { display: flex !important; }
+    }
+    @media (max-width: 768px) {
+      .rml-stack { flex-direction: column !important; }
+      .rml-section { padding: 48px 20px !important; }
+      .rml-hero-title { font-size: 32px !important; }
+      .rml-benefits-grid { grid-template-columns: 1fr !important; }
+      .rml-proof-grid { grid-template-columns: 1fr !important; }
+      .rml-offer-card { position: static !important; margin-top: 24px; }
+      .rml-hero-badge { left: 8px !important; bottom: -14px !important; padding: 8px 14px !important; }
+      .rml-footer-row { flex-direction: column !important; align-items: flex-start !important; }
+      .rml-nav-bar { padding: 12px 16px !important; gap: 8px !important; }
+      .rml-lang-label { display: none !important; }
+      .rml-lang-btn-main { padding: 8px 10px !important; }
+      .rml-img-slot { height: 220px !important; }
+      .rml-testi-card { width: 260px !important; }
+      .rml-guarantee-card, .rml-cta-image-card { padding: 24px 20px !important; }
+      .rml-brand-text { font-size: 15px !important; }
+    }
+    @media (max-width: 380px) {
+      .rml-hero-title { font-size: 27px !important; }
+    }
+  </style>
+</helmet>
+<div style="width:0;height:0;overflow:hidden;position:absolute;"><x-import component-from-global-scope="image-slot" from="./image-slot.js" hint-size="1px,1px"></x-import></div>
+
+<div style="{{ pageFadeStyle }}">
+
+  <div style="position:fixed;inset:0;z-index:1;overflow:hidden;pointer-events:none;opacity:0.3;">
+    <sc-for list="{{ bgSymbols }}" as="sym" hint-placeholder-count="16">
+      <span style="{{ sym.style }}">{{ sym.glyph }}</span>
+    </sc-for>
+    <sc-for list="{{ fadeSymbols }}" as="fsym" hint-placeholder-count="14">
+      <span style="{{ fsym.style }}">{{ fsym.glyph }}</span>
+    </sc-for>
+  </div>
+
+  <div style="{{ themeWrapperStyle }}">
+
+  <nav class="rml-nav-bar" style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 40px;position:sticky;top:0;background:color-mix(in oklab, var(--color-bg) 88%, transparent);backdrop-filter:blur(10px);box-shadow:0 1px 0 0 var(--color-neutral-800), 0 12px 24px -12px rgba(0,0,0,0.5);z-index:10;">
+    <div style="display:flex;align-items:center;gap:10px;min-width:0;">
+      <div style="width:30px;height:30px;flex-shrink:0;border-radius:50%;background:linear-gradient(135deg,#f6d576,#c9922f);display:flex;align-items:center;justify-content:center;box-shadow:0 0 16px 2px rgba(246,213,118,0.4);">
+        <span style="{{ logoStyle }}">{{ logoGlyph }}</span>
+      </div>
+      <div class="rml-brand-text" style="font-family:var(--font-heading);font-size:18px;font-weight:500;letter-spacing:0.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Нумерология с <span style="color:var(--color-accent-300);">Руми</span></div>
+    </div>
+    <div style="display:flex;align-items:center;gap:4px;padding:4px;border-radius:999px;background:color-mix(in oklab, var(--color-neutral-800) 55%, transparent);" class="rml-hide-mobile">
+      <a href="#home" onClick="{{ onNavHome }}" style="font-size:14px;color:var(--color-neutral-300);padding:8px 16px;border-radius:999px;transition:background .2s ease,color .2s ease;" style-hover="background:color-mix(in oklab, var(--color-accent) 16%, transparent);color:var(--color-text);">{{ t.nav.home }}</a>
+      <a href="#problem" onClick="{{ onNavMethod }}" style="font-size:14px;color:var(--color-neutral-300);padding:8px 16px;border-radius:999px;transition:background .2s ease,color .2s ease;" style-hover="background:color-mix(in oklab, var(--color-accent) 16%, transparent);color:var(--color-text);">{{ t.nav.method }}</a>
+      <a href="#offer" onClick="{{ onNavServices }}" style="font-size:14px;color:var(--color-neutral-300);padding:8px 16px;border-radius:999px;transition:background .2s ease,color .2s ease;" style-hover="background:color-mix(in oklab, var(--color-accent) 16%, transparent);color:var(--color-text);">{{ t.nav.services }}</a>
+      <a href="#about" onClick="{{ onNavAbout }}" style="font-size:14px;color:var(--color-neutral-300);padding:8px 16px;border-radius:999px;transition:background .2s ease,color .2s ease;" style-hover="background:color-mix(in oklab, var(--color-accent) 16%, transparent);color:var(--color-text);">{{ t.nav.about }}</a>
+    </div>
+    <div style="display:flex;align-items:center;gap:14px;">
+      <button onClick="{{ onToggleDarkMode }}" style="display:flex;align-items:center;justify-content:center;width:38px;height:38px;flex-shrink:0;border:1px solid var(--color-neutral-700);background:transparent;border-radius:999px;cursor:pointer;transition:border-color .2s ease;" style-hover="border-color:var(--color-accent-500);">
+        <span style="{{ themeIconStyle }}">{{ themeIcon }}</span>
+      </button>
+      <div style="position:relative;">
+        <button class="rml-lang-btn-main" onClick="{{ onToggleLangMenu }}" style="display:flex;align-items:center;gap:8px;border:1px solid var(--color-neutral-700);background:color-mix(in oklab, var(--color-neutral-900) 60%, transparent);color:var(--color-text);font-family:var(--font-body);font-size:14px;padding:8px 14px;border-radius:999px;cursor:pointer;transition:border-color .2s ease, box-shadow .2s ease;" style-hover="border-color:var(--color-accent-500);box-shadow:0 0 0 3px color-mix(in oklab, var(--color-accent) 18%, transparent);">
+          <span>{{ currentLangFlag }}</span>
+          <span class="rml-lang-label">{{ currentLangLabel }}</span>
+          <span style="font-size:10px;color:var(--color-neutral-400);">▾</span>
+        </button>
+        <div style="{{ langMenuStyle }}">
+          <sc-for list="{{ langs }}" as="lg" hint-placeholder-count="4">
+            <button onClick="{{ lg.onClick }}" data-active="{{ lg.active }}" style="display:flex;align-items:center;gap:10px;width:100%;border:none;background:transparent;color:var(--color-neutral-200);font-family:var(--font-body);font-size:14px;padding:10px 14px;cursor:pointer;text-align:left;border-radius:var(--radius-sm,6px);">
+            <span style="font-size:18px;">{{ lg.flag }}</span><span>{{ lg.label }}</span>
+            </button>
+          </sc-for>
+        </div>
+      </div>
+      <a href="{{ ctaHref }}" target="_blank" rel="noopener" class="rml-hide-mobile" style="display:inline-block;padding:9px 20px;border-radius:999px;background:linear-gradient(135deg,#f6d576,#c9922f);color:#241705;font-family:var(--font-heading);font-weight:600;font-size:14px;box-shadow:0 0 14px 2px rgba(246,213,118,0.4);">{{ t.ctaNav }}</a>
+      <button class="rml-hamburger" onClick="{{ onToggleMobileMenu }}" style="align-items:center;justify-content:center;width:38px;height:38px;border:1px solid var(--color-neutral-700);border-radius:var(--radius-sm,6px);background:transparent;cursor:pointer;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 6H20" stroke="var(--color-text)" stroke-width="2" stroke-linecap="round"></path><path d="M4 12H20" stroke="var(--color-text)" stroke-width="2" stroke-linecap="round"></path><path d="M4 18H20" stroke="var(--color-text)" stroke-width="2" stroke-linecap="round"></path></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div style="{{ mobileMenuStyle }}">
+    <button onClick="{{ onToggleDarkMode }}" style="display:flex;align-items:center;gap:8px;background:transparent;border:none;color:var(--color-neutral-200);font-size:15px;padding:12px 4px;border-bottom:1px solid var(--color-neutral-800);text-align:left;cursor:pointer;"><span style="{{ themeIconStyle }}">{{ themeIcon }}</span> {{ themeLabel }}</button>
+    <a href="#home" onClick="{{ onNavHomeMobile }}" style="font-size:16px;color:var(--color-neutral-200);padding:12px 4px;border-bottom:1px solid var(--color-neutral-800);">{{ t.nav.home }}</a>
+    <a href="#problem" onClick="{{ onNavMethodMobile }}" style="font-size:16px;color:var(--color-neutral-200);padding:12px 4px;border-bottom:1px solid var(--color-neutral-800);">{{ t.nav.method }}</a>
+    <a href="#offer" onClick="{{ onNavServicesMobile }}" style="font-size:16px;color:var(--color-neutral-200);padding:12px 4px;border-bottom:1px solid var(--color-neutral-800);">{{ t.nav.services }}</a>
+    <a href="#about" onClick="{{ onNavAboutMobile }}" style="font-size:16px;color:var(--color-neutral-200);padding:12px 4px;border-bottom:1px solid var(--color-neutral-800);">{{ t.nav.about }}</a>
+    <a href="{{ ctaHref }}" target="_blank" rel="noopener" style="display:block;text-align:center;margin-top:16px;padding:14px;border-radius:999px;background:linear-gradient(135deg,#f6d576,#c9922f);color:#241705;font-family:var(--font-heading);font-weight:600;font-size:15px;">{{ t.ctaNav }}</a>
+  </div>
+
+  <section id="home" class="rml-section" style="max-width:1400px;margin:0 auto;padding:110px 40px 64px;display:flex;gap:56px;align-items:center;position:relative;overflow:hidden;">
+    <div style="position:absolute;top:-160px;left:-120px;width:520px;height:520px;background:radial-gradient(circle, color-mix(in oklab, var(--color-accent) 22%, transparent) 0%, transparent 70%);pointer-events:none;"></div>
+    <div class="rml-stack" style="display:flex;gap:56px;align-items:center;width:100%;position:relative;">
+      <div style="flex:1.1;min-width:0;">
+        <div style="display:inline-flex;align-items:center;gap:8px;border:1px solid var(--color-accent-700);background:color-mix(in oklab, var(--color-accent) 12%, transparent);color:var(--color-accent-100);font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:20px;">{{ t.hero.eyebrow }}</div>
+        <h1 class="rml-hero-title" style="font-family:var(--font-heading);font-weight:500;font-size:56px;line-height:1.1;margin:0 0 24px;letter-spacing:-0.02em;">{{ t.hero.title }}</h1>
+        <p class="rml-p" style="font-size:19px;margin:0 0 36px;">{{ t.hero.sub }}</p>
+        <div style="position:relative;display:inline-block;" onMouseEnter="{{ onHeroHoverStart }}" onMouseLeave="{{ onHeroHoverEnd }}">
+          <sc-for list="{{ heroSymbols }}" as="sym" hint-placeholder-count="6">
+            <span style="{{ sym.style }}">{{ sym.glyph }}</span>
+          </sc-for>
+          <a href="{{ ctaHref }}" target="_blank" rel="noopener" class="rml-cta-btn" style="position:relative;z-index:1;display:inline-block;padding:16px 32px;border-radius:999px;background:linear-gradient(135deg,#f6d576,#c9922f);color:#241705;font-family:var(--font-heading);font-weight:600;font-size:16px;box-shadow:0 0 24px 4px rgba(246,213,118,0.55),0 0 60px 10px rgba(201,146,47,0.3);border:none;">{{ t.hero.cta }}</a>
+        </div>
+      </div>
+      <div style="flex:0.9;min-width:280px;position:relative;">
+        <div class="rml-img-float" style="border-radius:12px;">
+          <image-slot id="hero-photo" shape="rounded" radius="12" class="rml-img-slot" placeholder="ФОТОГРАФИЯ - Руми / хиро визуал" src="images/hero-photo.webp" style="width:100%;height:340px;"></image-slot>
+        </div>
+        <div class="rml-hero-badge" style="position:absolute;left:-16px;bottom:-20px;background:var(--color-neutral-900);border:1px solid var(--color-neutral-700);border-radius:var(--radius-md,8px);padding:14px 20px;box-shadow:var(--shadow-md);z-index:2;">
+          <div style="font-family:var(--font-heading);font-size:22px;font-weight:600;color:#f6d576;">20+</div>
+          <div style="font-size:12px;color:var(--color-neutral-300);white-space:nowrap;">{{ t.hero.badge }}</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="problem" class="rml-section" style="max-width:1400px;margin:0 auto;padding:96px 40px;border-top:1px solid var(--color-neutral-800);">
+    <div class="rml-stack" style="display:flex;gap:48px;align-items:flex-start;">
+      <div style="flex:1;">
+        <h2 style="font-family:var(--font-heading);font-weight:500;font-size:32px;margin:0 0 24px;">{{ t.problem.title }}</h2>
+        <p class="rml-p" style="margin:0 0 18px;">{{ t.problem.p1 }}</p>
+        <p class="rml-p" style="margin:0;">{{ t.problem.p2 }}</p>
+      </div>
+      <div class="rml-img-float" style="flex:0.7;min-width:240px;border-radius:12px;">
+        <image-slot id="problem-photo" shape="rounded" radius="12" class="rml-img-slot" placeholder="ФОТОГРАФИЯ/ИЛЮСТРАЦИЯ - усещане за objустрация" src="images/problem-photo.webp" style="width:100%;height:260px;"></image-slot>
+      </div>
+    </div>
+  </section>
+
+  <section class="rml-section" style="max-width:1400px;margin:0 auto;padding:96px 40px;border-top:1px solid var(--color-neutral-800);">
+    <div class="rml-stack" style="display:flex;gap:48px;align-items:flex-start;">
+      <div class="rml-img-float" style="flex:0.7;min-width:240px;order:1;border-radius:12px;">
+        <image-slot id="solution-photo" shape="rounded" radius="12" class="rml-img-slot" placeholder="ФОТОГРАФИЯ - сесия / калкулация на код" src="images/solution-photo.webp" style="width:100%;height:260px;"></image-slot>
+      </div>
+      <div style="flex:1;order:2;">
+        <h2 style="font-family:var(--font-heading);font-weight:500;font-size:32px;margin:0 0 24px;">{{ t.solution.title }}</h2>
+        <p class="rml-p" style="margin:0;">{{ t.solution.body }}</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="rml-section" style="max-width:1400px;margin:0 auto;padding:96px 40px;border-top:1px solid var(--color-neutral-800);">
+    <div class="rml-stack" style="display:flex;gap:48px;align-items:center;">
+      <div class="rml-img-float" style="flex:0.8;min-width:220px;border-radius:12px;">
+        <image-slot id="rumy-photo" shape="rounded" radius="12" class="rml-img-slot" placeholder="ФОТОГРАФИЯ - портрет на Руми Стефанова" src="images/rumy-photo.webp" style="width:100%;height:320px;"></image-slot>
+      </div>
+      <div style="flex:1.2;">
+        <h2 style="font-family:var(--font-heading);font-weight:500;font-size:32px;margin:0 0 20px;">{{ t.credibility.title }}</h2>
+        <p class="rml-p" style="margin:0 0 24px;max-width:60ch;">{{ t.credibility.body }}</p>
+        <p style="font-family:var(--font-heading);font-style:italic;font-size:20px;color:var(--color-accent-300);border-left:2px solid var(--color-accent);padding-left:18px;margin:0;">{{ t.credibility.quote }}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="rml-section" style="max-width:1400px;margin:0 auto;padding:96px 40px;border-top:1px solid var(--color-neutral-800);">
+    <div style="display:inline-flex;align-items:center;gap:8px;border:1px solid var(--color-accent-700);background:color-mix(in oklab, var(--color-accent) 12%, transparent);color:var(--color-accent-100);font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:18px;">{{ t.benefits.eyebrow }}</div>
+    <h2 style="font-family:var(--font-heading);font-weight:500;font-size:32px;margin:0 0 40px;">{{ t.benefits.title }}</h2>
+    <div class="rml-benefits-grid" style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px;">
+      <sc-for list="{{ t.benefits.items }}" as="item" hint-placeholder-count="6">
+        <div style="display:flex;gap:16px;align-items:flex-start;border:1px solid var(--color-neutral-800);border-radius:var(--radius-md,8px);padding:20px;transition:border-color .2s ease,background .2s ease;" style-hover="border-color:var(--color-accent-700);background:color-mix(in oklab, var(--color-neutral-900) 70%, transparent);">
+          <span style="display:flex;align-items:center;justify-content:center;flex-shrink:0;width:32px;height:32px;border-radius:50%;background:color-mix(in oklab, var(--color-accent) 16%, transparent);">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M4 12L10 18L20 6" stroke="var(--color-accent-100)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </span>
+          <p style="margin:0;font-size:16px;line-height:1.55;color:var(--color-neutral-200);padding-top:5px;">{{ item }}</p>
+        </div>
+      </sc-for>
+    </div>
+    <div style="margin-top:44px;">
+      <a href="https://rumysekicki.com/personality_code" target="_blank" rel="noopener" class="rml-pulse-btn" style="display:inline-block;padding:16px 32px;border-radius:999px;background:linear-gradient(135deg,#f6d576,#c9922f);color:#241705;font-family:var(--font-heading);font-weight:600;font-size:16px;border:none;">{{ t.calcCta }}</a>
+    </div>
+  </section>
+
+  <section class="rml-section" style="max-width:1400px;margin:0 auto;padding:96px 40px;border-top:1px solid var(--color-neutral-800);">
+    <h2 style="font-family:var(--font-heading);font-weight:500;font-size:32px;margin:0 0 40px;">{{ t.proof.title }}</h2>
+    <div class="rml-marquee" style="overflow:hidden;">
+      <div class="rml-marquee-track" style="display:flex;gap:24px;width:max-content;">
+        <sc-for list="{{ testimonialCardsLoop }}" as="card" hint-placeholder-count="6">
+          <div class="card rml-testi-card" style="background:var(--color-neutral-900);border:1px solid var(--color-neutral-800);border-radius:var(--radius-md,8px);padding:24px;width:340px;flex-shrink:0;display:flex;flex-direction:column;gap:16px;">
+            <p style="margin:0;font-size:15px;line-height:1.6;color:var(--color-neutral-200);flex:1;">{{ card.quote }}</p>
+            <div style="display:flex;align-items:center;gap:12px;border-top:1px solid var(--color-neutral-800);padding-top:14px;">
+              <div class="rml-avatar-float" style="width:40px;height:40px;flex-shrink:0;"><image-slot id="{{ card.slotId }}" shape="circle" placeholder="снимка" src="{{ card.imgSrc }}" style="width:100%;height:100%;"></image-slot></div>
+              <div>
+                <div style="font-size:14px;font-weight:500;">{{ card.name }}</div>
+                <div style="font-size:12px;color:var(--color-neutral-400);">{{ card.loc }}</div>
+              </div>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section id="offer" class="rml-section" style="max-width:1400px;margin:0 auto;padding:96px 40px;border-top:1px solid var(--color-neutral-800);">
+    <div class="rml-stack" style="display:flex;gap:48px;">
+      <div style="flex:1;">
+        <h2 style="font-family:var(--font-heading);font-weight:500;font-size:32px;margin:0 0 20px;">{{ t.offer.title }}</h2>
+        <p class="rml-p" style="margin:0 0 28px;">{{ t.offer.body }}</p>
+        <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:32px;">
+          <sc-for list="{{ t.offer.bullets }}" as="b" hint-placeholder-count="3">
+            <div style="display:flex;gap:12px;align-items:flex-start;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink:0;margin-top:5px;"><path d="M4 12L10 18L20 6" stroke="var(--color-accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+              <p style="margin:0;font-size:16px;color:var(--color-neutral-200);">{{ b }}</p>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+      <div style="flex:0.6;min-width:260px;">
+        <div class="rml-offer-card" style="border:1px solid var(--color-neutral-700);border-radius:var(--radius-md,8px);padding:32px;background:var(--color-neutral-900);position:sticky;top:100px;">
+          <div style="font-family:var(--font-heading);font-size:40px;font-weight:500;margin-bottom:4px;">{{ t.offer.price }}</div>
+          <div style="font-size:13px;color:var(--color-neutral-400);margin-bottom:24px;">{{ t.offer.priceNote }}</div>
+          <a href="{{ ctaHref }}" target="_blank" rel="noopener" class="rml-cta-btn" style="display:block;text-align:center;padding:16px 32px;border-radius:999px;background:linear-gradient(135deg,#f6d576,#c9922f);color:#241705;font-family:var(--font-heading);font-weight:600;font-size:16px;box-shadow:0 0 24px 4px rgba(246,213,118,0.55),0 0 60px 10px rgba(201,146,47,0.3);border:none;">{{ t.offer.cta }}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="rml-section" style="max-width:1400px;margin:0 auto;padding:96px 40px;border-top:1px solid var(--color-neutral-800);">
+    <h2 style="font-family:var(--font-heading);font-weight:500;font-size:32px;margin:0 0 40px;">{{ t.faq.title }}</h2>
+    <div style="display:flex;flex-direction:column;gap:10px;">
+      <sc-for list="{{ faqItems }}" as="item" hint-placeholder-count="6">
+        <div style="border:1px solid var(--color-neutral-800);border-radius:var(--radius-md,8px);background:{{ item.cardBg }};transition:background .2s ease,border-color .2s ease;">
+          <button onClick="{{ item.onClick }}" style="display:flex;align-items:center;justify-content:space-between;gap:20px;width:100%;background:transparent;border:none;text-align:left;padding:20px 22px;cursor:pointer;color:var(--color-text);font-family:var(--font-heading);font-size:17px;font-weight:500;">
+            <span>{{ item.q }}</span>
+            <span style="display:flex;align-items:center;justify-content:center;flex-shrink:0;width:32px;height:32px;border-radius:50%;background:color-mix(in oklab, #f6d576 16%, transparent);">
+              <span style="{{ item.iconStyle }}">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M4 12L20 12" stroke="#f6d576" stroke-width="2.4" stroke-linecap="round"></path><path d="M12 4L12 20" stroke="#f6d576" stroke-width="2.4" stroke-linecap="round" style="{{ item.plusVStyle }}"></path></svg>
+              </span>
+            </span>
+          </button>
+          <div style="{{ item.panelStyle }}">
+            <p class="rml-p" style="margin:0 22px 22px;max-width:none;">{{ item.a }}</p>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section class="rml-section" style="max-width:1400px;margin:0 auto;padding:96px 40px;border-top:1px solid var(--color-neutral-800);">
+    <div class="rml-guarantee-card" style="border:1px solid #c9922f;border-radius:var(--radius-md,8px);padding:36px 40px;background:linear-gradient(160deg, color-mix(in oklab, #f6d576 10%, var(--color-neutral-900)), var(--color-neutral-900));box-shadow:0 0 40px 6px rgba(246,213,118,0.22), 0 0 90px 16px rgba(201,146,47,0.12);">
+      <h2 style="font-family:var(--font-heading);font-weight:500;font-size:28px;margin:0 0 20px;color:#f6d576;">{{ t.guarantee.title }}</h2>
+      <p class="rml-p" style="margin:0;">{{ t.guarantee.body }}</p>
+    </div>
+  </section>
+
+  <section style="position:relative;background:var(--color-section-bg, var(--color-neutral-900));overflow:hidden;">
+    <div style="position:absolute;inset:0;background-image:url('assets/cta-bg.png');background-size:cover;background-position:center;opacity:0.2;"></div>
+    <div style="position:absolute;top:0;left:0;right:0;height:120px;background:linear-gradient(to bottom, var(--color-bg), transparent);pointer-events:none;"></div>
+    <div style="position:absolute;bottom:0;left:0;right:0;height:120px;background:linear-gradient(to top, var(--color-bg), transparent);pointer-events:none;"></div>
+    <div class="rml-section rml-cta-image-card" style="max-width:1400px;margin:0 auto;padding:96px 40px;text-align:left;position:relative;">
+      <h2 style="font-family:var(--font-heading);font-weight:500;font-size:32px;margin:0 0 20px;max-width:24ch;">{{ t.ctaBlock.title }}</h2>
+      <p class="rml-p" style="margin:0 0 32px;">{{ t.ctaBlock.body }}</p>
+      <a href="{{ ctaHref }}" target="_blank" rel="noopener" class="rml-cta-btn" style="display:inline-block;padding:16px 32px;border-radius:999px;background:linear-gradient(135deg,#f6d576,#c9922f);color:#241705;font-family:var(--font-heading);font-weight:600;font-size:16px;box-shadow:0 0 24px 4px rgba(246,213,118,0.55),0 0 60px 10px rgba(201,146,47,0.3);border:none;">{{ t.ctaBlock.button }}</a>
+    </div>
+  </section>
+
+  <section class="rml-section" style="max-width:1400px;margin:0 auto;padding:96px 40px;border-top:1px solid var(--color-neutral-800);">
+    <h2 style="font-family:var(--font-heading);font-weight:500;font-size:28px;margin:0 0 20px;">{{ t.warning.title }}</h2>
+    <p class="rml-p" style="margin:0;">{{ t.warning.body }}</p>
+  </section>
+
+  <section class="rml-section" style="max-width:1400px;margin:0 auto;padding:0 40px 96px;">
+    <p style="font-size:15px;color:var(--color-neutral-400);border-top:1px solid var(--color-neutral-800);padding-top:32px;max-width:65ch;">{{ t.ps }}</p>
+  </section>
+
+  <footer style="border-top:1px solid var(--color-neutral-800);padding:48px 40px;">
+    <div class="rml-footer-row" style="max-width:1400px;margin:0 auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px;font-size:13px;color:var(--color-neutral-400);">
+      <div>
+        <div style="font-family:var(--font-heading);color:var(--color-text);margin-bottom:8px;">Rumy Sekicki</div>
+        <div>{{ t.footer.contact }}: <a href="mailto:sekickir@gmail.com" style="display:inline-flex;align-items:center;gap:6px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" style="flex-shrink:0;"><rect x="3" y="5" width="18" height="14" rx="2" stroke="var(--color-accent)" stroke-width="1.6"></rect><path d="M4 6.5L12 13L20 6.5" stroke="var(--color-accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>sekickir@gmail.com</a></div>
+      </div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;">
+        <a href="https://rumysekicki.com/privacy-policy" target="_blank" rel="noopener">{{ t.footer.privacy }}</a>
+        <a href="https://rumysekicki.com/terms" target="_blank" rel="noopener">{{ t.footer.terms }}</a>
+        <a href="https://rumysekicki.com/refund-policy" target="_blank" rel="noopener">{{ t.footer.refund }}</a>
+      </div>
+      <div style="display:flex;gap:18px;">
+        <a href="https://www.facebook.com/sekicki.rumy/" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:6px;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M14 8.5H16.5V5.2C16.06 5.14 14.55 5 12.79 5C9.12 5 6.61 7.24 6.61 11.35V14.5H3.5V18.2H6.61V29H10.44V18.2H13.53L14 14.5H10.44V11.8C10.44 10.74 10.73 8.5 14 8.5Z" stroke="var(--color-accent)" stroke-width="1.6" stroke-linejoin="round" transform="translate(0,-4)"></path></svg>
+          <span>Facebook</span>
+        </a>
+        <a href="https://www.instagram.com/rumy_sekicki/" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:6px;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="var(--color-accent)" stroke-width="1.6"></rect><circle cx="12" cy="12" r="4" stroke="var(--color-accent)" stroke-width="1.6"></circle><circle cx="17.2" cy="6.8" r="1.1" fill="var(--color-accent)"></circle></svg>
+          <span>Instagram</span>
+        </a>
+        <a href="https://www.youtube.com/@RumySekicki" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:6px;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="2.5" y="5.5" width="19" height="13" rx="4" stroke="var(--color-accent)" stroke-width="1.6"></rect><path d="M10.5 9.5L15 12L10.5 14.5V9.5Z" fill="var(--color-accent)"></path></svg>
+          <span>YouTube</span>
+        </a>
+      </div>
+    </div>
+    <div style="max-width:1400px;margin:24px auto 0;font-size:12px;color:var(--color-neutral-500);">© 2022-2026 RumySekicki.com. {{ t.footer.rights }}</div>
+  </footer>
+
+  </div>
+
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const TRANSLATIONS = {
+  bg: {
+    nav: { home: 'Начало', method: 'Метод', services: 'Услуги', about: 'За мен' },
+    ctaNav: 'Запази час',
+    hero: {
+      eyebrow: 'Метод Код на Личността',
+      title: 'Твоята рождена дата вече знае накъде да тръгнеш. Ти просто още не си я прочел/а.',
+      sub: 'Личен анализ по метода Код на Личността - за посока в кариерата, връзките и парите, с яснота, а не с гадаене.',
+      cta: 'Тествай своята рождена дата',
+      badge: 'години опит'
+    },
+    problem: {
+      title: 'Познато ли ти е това?',
+      p1: 'Сменяш посоки, пробваш различни неща, но усещането, че вървиш по своя път, не идва. Във връзките повтаряш едни и същи модели - различни хора, същия резултат. Пред важно решение за пари или кариера се колебаеш, защото не знаеш кое е правилно за теб конкретно, не общо за всеки.',
+      p2: 'Слушаш съвети от всички посоки. Хороскопи, тестове, статии. Но нищо от това не е скроено по твоята рождена дата и твоето име. Затова усещането за неяснота остава.'
+    },
+    solution: {
+      title: 'Код на Личността ти показва твоята Същностна Архитектура',
+      body: 'Чрез комбинация от числата в рождената ти дата и буквите в името ти, разчитам структурата, с която си роден/а. Не общи препоръки, а твоята конкретна карта - накъде е насочен потенциалът ти, какви модели се повтарят в отношенията ти и кои периоди носят растеж.'
+    },
+    credibility: {
+      title: 'Защо да довериш това точно на мен',
+      body: 'Аз съм Руми Стефанова. Над 20 години работя с числата като език на вътрешния свят, а от 2024 година добавих цифровата психология към метода си. Код на Личността е авторски подход, който съчетавам от нумерология, психология и стратегии за личностно развитие - изграждан и тестван с реални хора, не само на теория.',
+      quote: '"Числата не предсказват. Те разкриват."'
+    },
+    benefits: {
+      eyebrow: 'Резултати',
+      title: 'Какво получаваш конкретно',
+      items: [
+        'Виждаш накъде наистина е насочен потенциалът ти - не само каква е професията ти.',
+        'Разбираш модела, който се повтаря в отношенията ти, и какво да промениш в него.',
+        'Разпознаваш талантите, с които си роден/а, но досега не си използвал/а напълно.',
+        'Знаеш кои периоди носят растеж, кои изискват търпение - и спираш да бързаш срещу течението.',
+        'Вземаш решения за пари и кариера с повече увереност, защото знаеш кое пасва на теб.',
+        'Скрит бонус: разбираш защо определени хора или ситуации те изтощават - и спираш да търсиш вината в себе си.'
+      ]
+    },
+    calcCta: 'Открий своя код',
+    proof: { title: 'Какво казват клиентите' },
+    offer: {
+      title: 'Какво получаваш за 49.99 €',
+      body: 'Пакетът включва лична консултация Твоята Същностна Архитектура - задълбочен анализ на рождената ти дата и име, плюс мини-курса, който ти помага да приложиш резултатите в реалния си живот, а не просто да ги прочетеш и забравиш.',
+      bullets: [
+        'Личен анализ на рождената дата и името',
+        'Обяснение на твоя код в жив разговор',
+        'Мини-курс за прилагане на резултатите в 5-те ключови сфери'
+      ],
+      price: '49 €',
+      priceNote: 'Еднократно плащане, без абонамент.',
+      cta: 'Резервирай своето място'
+    },
+    faq: {
+      title: 'Често задавани въпроси',
+      items: [
+        { q: 'Какво е цифрова психология?', a: 'Съвременен поглед към поведенческите модели, който съчетавам с класическата нумерология в метода Код на Личността.' },
+        { q: 'Какво ми е необходимо за консултация?', a: 'Само рождената ти дата и пълното ти име. Останалото подготвям аз преди сесията.' },
+        { q: 'Мога ли да запиша сесията?', a: 'Да, кажи ми предварително, ако искаш да я запишеш.' },
+        { q: 'Достатъчен ли е безплатният бот и калкулаторът?', a: 'Калкулаторът дава първи насоки. Личната консултация върви в дълбочина и е скроена конкретно за теб.' },
+        { q: 'Предлагате ли възстановяване на суми?', a: 'Да, до 14 дни след консултацията, ако усетиш, че не ти е дала яснота.' },
+        { q: 'Мога ли да уча това професионално?', a: 'Мини-курсът е за лично приложение. За професионално обучение ми пиши директно на имейл.' }
+      ]
+    },
+    guarantee: {
+      title: 'Гаранция',
+      body: 'Ако до 14 дни след консултацията усетиш, че анализът не ти е дал яснота, връщам парите ти. Пишеш ми на имейл, без въпроси.'
+    },
+    ctaBlock: {
+      title: 'Следваща стъпка',
+      body: 'Резервираш часа си през формата по-долу. Ще получиш имейл за потвърждение и кратък въпросник за рождената дата и името ти преди сесията.',
+      button: 'Резервирай консултация'
+    },
+    warning: {
+      title: 'Ако отложиш',
+      body: 'След 6 месеца пак ще четеш случайни статии за знаци и съвпадения, вместо да имаш ясна карта. Ще вземаш същите решения по усещане, а не по разбиране на собствената си структура.'
+    },
+    ps: 'П.С. Пакетът от лична консултация и мини-курс струва 49 €, с гаранция за връщане на парите до 14 дни. Резервирай мястото си сега през бутона по-горе.',
+    footer: { contact: 'Контакт', rights: 'Всички права запазени.', privacy: 'Политика за поверителност', terms: 'Условия', refund: 'Политика за връщане' },
+    loc: { sweden: 'Швеция', digital: 'дигитален създател', clinic: 'директор на клиника за красота и здраве' }
+  },
+  en: {
+    nav: { home: 'Home', method: 'Method', services: 'Services', about: 'About' },
+    ctaNav: 'Book a Session',
+    hero: {
+      eyebrow: 'The Personality Code Method',
+      title: 'Your birth date already knows where you\u2019re headed. You just haven\u2019t read it yet.',
+      sub: 'A personal reading with the Personality Code method - direction in your career, relationships and money, with clarity instead of guessing.',
+      cta: 'Test Your Birth Date',
+      badge: 'years of experience'
+    },
+    problem: {
+      title: 'Does this sound familiar?',
+      p1: 'You change direction, try different things, but the feeling of walking your own path never quite arrives. In relationships you repeat the same pattern - different people, same outcome. Facing a big decision about money or career, you hesitate, because you don\u2019t know what\u2019s right for you specifically, not for people in general.',
+      p2: 'You take advice from every direction. Horoscopes, quizzes, articles. None of it is built from your actual birth date and name. So the fog stays.'
+    },
+    solution: {
+      title: 'The Personality Code reveals your Core Architecture',
+      body: 'By combining the numbers in your birth date with the letters in your name, I read the structure you were born with. Not general advice - your specific map: where your potential is actually pointed, which patterns repeat in your relationships, and which periods bring growth.'
+    },
+    credibility: {
+      title: 'Why trust this to me',
+      body: 'I\u2019m Rumy Stefanova. I\u2019ve worked with numbers as a language of the inner world for over 20 years, and since 2024 I\u2019ve added digital psychology to the method. The Personality Code is my own approach, combining numerology, psychology and personal-development strategy - built and tested with real people, not just in theory.',
+      quote: '"Numbers don\u2019t predict. They reveal."'
+    },
+    benefits: {
+      eyebrow: 'Results',
+      title: 'What you actually get',
+      items: [
+        'You see where your potential is really pointed - not just your job title.',
+        'You understand the pattern that repeats in your relationships, and what to change in it.',
+        'You recognize the talents you were born with but haven\u2019t fully used yet.',
+        'You know which periods bring growth and which ask for patience - and stop rushing against the current.',
+        'You make money and career decisions with more confidence, because you know what actually fits you.',
+        'Hidden bonus: you understand why certain people or situations drain you - and stop blaming yourself for it.'
+      ]
+    },
+    calcCta: 'Discover Your Code',
+    proof: { title: 'What clients say' },
+    offer: {
+      title: 'What you get for \u20ac49',
+      body: 'The package includes the personal consultation Your Core Architecture - an in-depth reading of your birth date and name - plus the mini-course that helps you apply the results in real life, not just read them and forget.',
+      bullets: [
+        'Personal reading of your birth date and name',
+        'Your code explained in a live conversation',
+        'Mini-course for applying the results across 5 key life areas'
+      ],
+      price: '\u20ac49',
+      priceNote: 'One-time payment, no subscription.',
+      cta: 'Reserve Your Spot'
+    },
+    faq: {
+      title: 'Frequently asked questions',
+      items: [
+        { q: 'What is digital psychology?', a: 'A modern view of behavioral patterns, which I combine with classic numerology in the Personality Code method.' },
+        { q: 'What do you need from me for a consultation?', a: 'Just your birth date and full name. I prepare everything else before the session.' },
+        { q: 'Can I record the session?', a: 'Yes, just tell me in advance if you\u2019d like to record it.' },
+        { q: 'Is the free calculator and bot enough?', a: 'The calculator gives first pointers. The personal consultation goes deep and is built specifically for you.' },
+        { q: 'Do you offer refunds?', a: 'Yes, within 14 days of your consultation, if you feel it didn\u2019t give you clarity.' },
+        { q: 'Can I learn this professionally?', a: 'The mini-course is for personal use. For professional training, email me directly.' }
+      ]
+    },
+    guarantee: {
+      title: 'Guarantee',
+      body: 'If within 14 days of your consultation you feel the reading didn\u2019t give you clarity, I refund you. Just email me, no questions asked.'
+    },
+    ctaBlock: {
+      title: 'Next step',
+      body: 'Book your slot through the form below. You\u2019ll get a confirmation email and a short questionnaire about your birth date and name before the session.',
+      button: 'Book Your Consultation'
+    },
+    warning: {
+      title: 'If you put it off',
+      body: 'In six months you\u2019ll still be reading random posts about signs and coincidences instead of holding a clear map. You\u2019ll keep making the same decisions by feel, not by understanding your own structure.'
+    },
+    ps: 'P.S. The personal consultation + mini-course package is \u20ac49, with a 14-day money-back guarantee. Reserve your spot now through the button above.',
+    footer: { contact: 'Contact', rights: 'All rights reserved.', privacy: 'Privacy Policy', terms: 'Terms', refund: 'Refund Policy' },
+    loc: { sweden: 'Sweden', digital: 'digital creator', clinic: 'beauty & health clinic director' }
+  },
+  ru: {
+    nav: { home: 'Главная', method: 'Метод', services: 'Услуги', about: 'Обо мне' },
+    ctaNav: 'Записаться',
+    hero: {
+      eyebrow: 'Метод Код Личности',
+      title: 'Дата рождения уже знает, куда тебе идти. Осталось её прочитать.',
+      sub: 'Личный разбор по методу Код Личности - направление в карьере, отношениях и деньгах, без гаданий.',
+      cta: 'Проверь свою дату рождения',
+      badge: 'лет опыта'
+    },
+    problem: {
+      title: 'Узнаёшь себя?',
+      p1: 'Меняешь направление, пробуешь разное, но ощущение, что идёшь своим путём, всё не приходит. В отношениях повторяется один и тот же сценарий - люди разные, результат один. Перед важным решением про деньги или карьеру медлишь, потому что не знаешь, что подходит именно тебе, а не людям вообще.',
+      p2: 'Слушаешь советы отовсюду. Гороскопы, тесты, статьи. Но ничего из этого не построено на твоей дате рождения и имени. Поэтому ясности не прибавляется.'
+    },
+    solution: {
+      title: 'Код Личности показывает твою Сущностную Архитектуру',
+      body: 'Соединяю цифры твоей даты рождения с буквами имени и читаю структуру, с которой ты родился. Не общие советы, а твоя конкретная карта: куда направлен потенциал, какой сценарий повторяется в отношениях, какие периоды приносят рост.'
+    },
+    credibility: {
+      title: 'Почему можно доверять именно мне',
+      body: 'Я Руми Стефанова. Больше 20 лет работаю с числами как языком внутреннего мира, а с 2024 года добавила в метод цифровую психологию. Код Личности - мой авторский подход, соединяющий нумерологию, психологию и стратегии личностного развития, проверенный на реальных людях, а не только в теории.',
+      quote: '"Числа не предсказывают. Они раскрывают."'
+    },
+    benefits: {
+      eyebrow: 'Результаты',
+      title: 'Что получаешь на практике',
+      items: [
+        'Видишь, куда на самом деле направлен потенциал - не только название должности.',
+        'Понимаешь сценарий, который повторяется в отношениях, и что в нём менять.',
+        'Узнаёшь таланты, с которыми родился, но пока не использовал полностью.',
+        'Знаешь, какие периоды приносят рост, а какие требуют терпения - и перестаёшь торопить события.',
+        'Принимаешь решения про деньги и карьеру увереннее, потому что знаешь, что тебе подходит.',
+        'Скрытый бонус: понимаешь, почему одни люди или ситуации выматывают - и перестаёшь винить себя.'
+      ]
+    },
+    calcCta: 'Узнать свой код',
+    proof: { title: 'Что говорят клиенты' },
+    offer: {
+      title: 'Что входит в пакет за 49 €',
+      body: 'В пакет входит личная консультация Твоя Сущностная Архитектура - подробный разбор даты рождения и имени - и мини-курс, который помогает применить результаты в жизни, а не просто прочитать и забыть.',
+      bullets: [
+        'Личный разбор даты рождения и имени',
+        'Разбор кода в живом разговоре',
+        'Мини-курс по применению результатов в 5 ключевых сферах'
+      ],
+      price: '49 €',
+      priceNote: 'Разовый платёж, без подписки.',
+      cta: 'Забронировать место'
+    },
+    faq: {
+      title: 'Частые вопросы',
+      items: [
+        { q: 'Что такое цифровая психология?', a: 'Современный взгляд на поведенческие модели, который я соединяю с классической нумерологией в методе Код Личности.' },
+        { q: 'Что нужно для консультации?', a: 'Только твоя дата рождения и полное имя. Остальное готовлю сама до сессии.' },
+        { q: 'Можно ли записать сессию?', a: 'Да, просто предупреди заранее, если хочешь записать.' },
+        { q: 'Достаточно ли бесплатного калькулятора?', a: 'Калькулятор даёт первые ориентиры. Личная консультация идёт вглубь и построена конкретно под тебя.' },
+        { q: 'Есть ли возврат денег?', a: 'Да, в течение 14 дней после консультации, если почувствуешь, что разбор не дал ясности.' },
+        { q: 'Можно ли научиться этому профессионально?', a: 'Мини-курс для личного применения. Для профессионального обучения напиши мне на почту.' }
+      ]
+    },
+    guarantee: {
+      title: 'Гарантия',
+      body: 'Если в течение 14 дней после консультации почувствуешь, что разбор не дал ясности, верну деньги. Просто напиши на почту, без объяснений.'
+    },
+    ctaBlock: {
+      title: 'Что дальше',
+      body: 'Бронируешь время через форму ниже. Придёт письмо с подтверждением и короткая анкета про дату рождения и имя перед сессией.',
+      button: 'Записаться на консультацию'
+    },
+    warning: {
+      title: 'Если отложить',
+      body: 'Через полгода снова будешь читать случайные посты про совпадения вместо чёткой карты. Будешь принимать те же решения по ощущению, а не по пониманию своей структуры.'
+    },
+    ps: 'П.С. Пакет из личной консультации и мини-курса стоит 49 €, с гарантией возврата денег в течение 14 дней. Забронируй место сейчас через кнопку выше.',
+    footer: { contact: 'Контакты', rights: 'Все права защищены.', privacy: 'Политика конфиденциальности', terms: 'Условия', refund: 'Политика возврата' },
+    loc: { sweden: 'Швеция', digital: 'диджитал-креатор', clinic: 'директор клиники красоты и здоровья' }
+  },
+  sr: {
+    nav: { home: 'Почетна', method: 'Метод', services: 'Услуге', about: 'О мени' },
+    ctaNav: 'Закажи термин',
+    hero: {
+      eyebrow: 'Метод Код Личности',
+      title: 'Твој датум рођења већ зна куда да кренеш. Само га још ниси прочитао/ла.',
+      sub: 'Лична анализа по методи Код Личности - за правац у каријери, везама и парама, са јасноћом, не нагађањем.',
+      cta: 'Тестирај свој датум рођења',
+      badge: 'година искуства'
+    },
+    problem: {
+      title: 'Да ли ти ово звучи познато?',
+      p1: 'Мењаш правац, пробаш разне ствари, али осећај да идеш својим путем не долази. У везама понављаш исти образац - различити људи, исти резултат. Пред важном одлуком о новцу или каријери оклеваш, јер не знаш шта одговара баш теби, не људима уопште.',
+      p2: 'Слушаш савете са свих страна. Хороскопи, тестови, чланци. Ништа од тога није направљено на основу твог датума рођења и имена. Зато нејасноћа остаје.'
+    },
+    solution: {
+      title: 'Код Личности показује твоју Суштинску Архитектуру',
+      body: 'Спајам бројеве из твог датума рођења са словима имена и читам структуру са којом си рођен/а. Не општи савети, него твоја конкретна мапа: куда је усмерен твој потенцијал, који образац се понавља у везама, који периоди доносе раст.'
+    },
+    credibility: {
+      title: 'Зашто да верујеш баш мени',
+      body: 'Ја сам Руми Стефанова. Више од 20 година радим са бројевима као језиком унутрашњег света, а од 2024. додала сам дигиталну психологију методи. Код Личности је мој ауторски приступ који спаја нумерологију, психологију и стратегије личног развоја - проверен на стварним људима, не само у теорији.',
+      quote: '"Бројеви не предвиђају. Они откривају."'
+    },
+    benefits: {
+      eyebrow: 'Резултати',
+      title: 'Шта конкретно добијаш',
+      items: [
+        'Видиш куда је стварно усмерен твој потенцијал - не само који ти је посао.',
+        'Разумеш образац који се понавља у твојим везама и шта да промениш у њему.',
+        'Препознајеш таленте са којима си рођен/а, а до сад их ниси користио/ла у потпуности.',
+        'Знаш који периоди доносе раст, а који траже стрпљење - и престајеш да журиш против струје.',
+        'Доносиш одлуке о новцу и каријери са више сигурности, јер знаш шта ти заиста одговара.',
+        'Скривени бонус: разумеш зашто те одређени људи или ситуације исцрпљују - и престајеш да кривиш себе за то.'
+      ]
+    },
+    calcCta: 'Откриј свој код',
+    proof: { title: 'Шта кажу клијенти' },
+    offer: {
+      title: 'Шта добијаш за 49 €',
+      body: 'Пакет укључује личну консултацију Твоја Суштинска Архитектура - детаљну анализу твог датума рођења и имена - плус мини-курс који ти помаже да резултате примениш у стварном животу, не само да их прочиташ и заборавиш.',
+      bullets: [
+        'Лична анализа датума рођења и имена',
+        'Објашњење твог кода у живом разговору',
+        'Мини-курс за примену резултата у 5 кључних области'
+      ],
+      price: '49 €',
+      priceNote: 'Једнократно плаћање, без претплате.',
+      cta: 'Резервиши своје место'
+    },
+    faq: {
+      title: 'Често постављана питања',
+      items: [
+        { q: 'Шта је дигитална психологија?', a: 'Савремен поглед на обрасце понашања, који спајам са класичном нумерологијом у методи Код Личности.' },
+        { q: 'Шта ми је потребно за консултацију?', a: 'Само твој датум рођења и пуно име. Остало припремам ја пре сесије.' },
+        { q: 'Могу ли да снимим сесију?', a: 'Да, само ми реци унапред ако желиш да је снимиш.' },
+        { q: 'Да ли је бесплатни калкулатор довољан?', a: 'Калкулатор даје прве смернице. Лична консултација иде дубље и прављена је баш за тебе.' },
+        { q: 'Да ли нудите повраћај новца?', a: 'Да, у року од 14 дана после консултације, ако осетиш да ти анализа није донела јасноћу.' },
+        { q: 'Могу ли ово да учим професионално?', a: 'Мини-курс је за личну примену. За професионалну обуку пиши ми директно на имејл.' }
+      ]
+    },
+    guarantee: {
+      title: 'Гаранција',
+      body: 'Ако у року од 14 дана после консултације осетиш да ти анализа није донела јасноћу, враћам ти новац. Пишеш ми на имејл, без питања.'
+    },
+    ctaBlock: {
+      title: 'Следећи корак',
+      body: 'Резервишеш термин преко форме испод. Добићеш имејл потврду и кратак упитник о датуму рођења и имену пре сесије.',
+      button: 'Резервиши консултацију'
+    },
+    warning: {
+      title: 'Ако одложиш',
+      body: 'За шест месеци и даље ћеш читати случајне текстове о знацима и подударностима, уместо да имаш јасну мапу. Доносићеш исте одлуке по осећају, не по разумевању сопствене структуре.'
+    },
+    ps: 'П.С. Пакет личне консултације и мини-курса кошта 49 €, са гаранцијом повраћаја новца у року од 14 дана. Резервиши своје место сада преко дугмета изнад.',
+    footer: { contact: 'Контакт', rights: 'Сва права задржана.', privacy: 'Политика приватности', terms: 'Услови', refund: 'Политика повраћаја' },
+    loc: { sweden: 'Шведска', digital: 'дигитални креатор', clinic: 'директорка клинике лепоте и здравља' }
+  }
+};
+
+const TESTIMONIALS_RAW = [
+  { name: 'Desislava Georgieva', locKey: 'sweden', slotId: 'testi-rumiana',
+    quote: 'Мисля, че не беше случайно да срещна Руми и нумерологията, и се радвам че я срещнах. Потърсих я за един анализ и мога само да кажа, че е една от най-добрите нумеролози в социалните мрежи. Препоръчвам я от цялата си същност!' },
+  { name: 'Martin', locKey: 'digital', slotId: 'testi-martin',
+    quote: 'I have been inspired by photography since I was young. I am now a digital creator, and my clients have millions of views on social networks. Your numerology analysis confirmed my calling and mission in life.' },
+  { name: 'Svetlana S.', locKey: 'clinic', slotId: 'testi-svetlana',
+    quote: 'Muchas cosas se han cumplido según tu análisis pronóstico. Me gusta mucho cómo divides la información en etapas y explicas con detalle cada significado.' }
+];
+
+const LANG_META = {
+  bg: { label: 'Български', flag: '\u{1F1E7}\u{1F1EC}' },
+  en: { label: 'English', flag: '\u{1F1EC}\u{1F1E7}' },
+  ru: { label: '\u0420\u0443\u0441\u0441\u043a\u0438\u0439', flag: '\u{1F1F7}\u{1F1FA}' },
+  sr: { label: '\u0421\u0440\u043f\u0441\u043a\u0438', flag: '\u{1F1F7}\u{1F1F8}' }
+};
+
+const HERO_SYMBOLS = [
+  { glyph: '7', top: '-34px', left: '4%', size: 30 },
+  { glyph: '∞', top: '50%', left: '-8%', size: 34 },
+  { glyph: '9', top: '-22px', left: '48%', size: 26 },
+  { glyph: '3', top: '60%', left: '92%', size: 28 },
+  { glyph: '☉', top: '-30px', left: '82%', size: 24 },
+  { glyph: '11', top: '70%', left: '30%', size: 22 }
+];
+
+const BG_GLYPHS = ['7', '3', '9', '11', '\u221E', '\u2609', '1', '22', '5', '\u2605', '4', '8', '6', '2', '\u25C7', '13'];
+
+const BG_SYMBOLS = BG_GLYPHS.map((glyph, i) => {
+  const left = (i * 6.4 + (i % 3) * 4) % 100;
+  const duration = 14 + (i % 5) * 4;
+  const delay = -(i * 3.7);
+  const size = 18 + (i % 4) * 8;
+  return {
+    glyph,
+    style: 'position:absolute;top:0;left:' + left + '%;font-family:var(--font-heading);font-size:' + size + 'px;color:#f6d576;' +
+      'animation:rml-fall ' + duration + 's linear infinite;animation-delay:' + delay + 's;'
+  };
+});
+
+const FADE_GLYPHS = ['07.03', '14.11', '29.06', '02.09', '19', '23.05', '01.12', '17', '9', '05.08', '21.04', '3', '11.10', '28'];
+
+const FADE_SYMBOLS = FADE_GLYPHS.map((glyph, i) => {
+  const top = (i * 7.3 + (i % 4) * 11) % 92;
+  const left = (i * 13.1 + (i % 5) * 9) % 90;
+  const duration = 6 + (i % 5) * 2;
+  const delay = -(i * 2.3);
+  const size = 16 + (i % 3) * 6;
+  return {
+    glyph,
+    style: 'position:absolute;top:' + top + '%;left:' + left + '%;font-family:var(--font-heading);font-size:' + size + 'px;color:#f6d576;opacity:0;' +
+      'animation:rml-fade ' + duration + 's ease-in-out infinite;animation-delay:' + delay + 's;'
+  };
+});
+
+const LOGO_GLYPHS = ['7', '3', '9', '11', '\u221E', '\u2609'];
+
+class Component extends DCLogic {
+  state = { lang: 'bg', heroHover: false, langMenuOpen: false, logoIdx: 0, logoVisible: true, faqOpen: null, mobileMenuOpen: false, darkMode: true };
+
+  componentDidMount() {
+    this._logoTimer = setInterval(() => {
+      this.setState({ logoVisible: false });
+      setTimeout(() => {
+        this.setState(s => ({ logoIdx: (s.logoIdx + 1) % LOGO_GLYPHS.length, logoVisible: true }));
+      }, 420);
+    }, 2600);
+  }
+
+  componentWillUnmount() {
+    clearInterval(this._logoTimer);
+  }
+
+  navigateTo(id) {
+    this.setState({ fading: true });
+    setTimeout(() => {
+      const el = document.getElementById(id);
+      if (el) {
+        const top = el.getBoundingClientRect().top + window.scrollY - 80;
+        window.scrollTo({ top, behavior: 'auto' });
+      }
+      this.setState({ fading: false });
+    }, 350);
+  }
+
+  renderVals() {
+    const hovering = this.state.heroHover;
+    const menuOpen = this.state.langMenuOpen;
+    const heroSymbols = HERO_SYMBOLS.map((s, i) => {
+      const enterTransition = 'opacity .3s ease ' + (i * 55) + 'ms, transform .5s cubic-bezier(.34,1.56,.64,1) ' + (i * 55) + 'ms';
+      const leaveTransition = 'opacity .35s ease, transform .35s ease';
+      return {
+        glyph: s.glyph,
+        style: 'position:absolute;top:' + s.top + ';left:' + s.left + ';font-family:var(--font-heading);font-size:' + s.size + 'px;color:#f6d576;text-shadow:0 0 12px rgba(246,213,118,0.8);pointer-events:none;z-index:0;' +
+          'opacity:' + (hovering ? 1 : 0) + ';' +
+          'transform:translate(-50%,-50%) scale(' + (hovering ? 1 : 0.3) + ')' + (hovering ? '' : ' translateY(6px)') + ';' +
+          'transition:' + (hovering ? enterTransition : leaveTransition) + ';'
+      };
+    });
+    const dark = this.state.darkMode;
+    const themeVars = dark ? '' :
+      '--color-bg:#f7f6f3;--color-text:#1c1b1a;' +
+      '--color-neutral-100:#141312;--color-neutral-200:#2e2c29;--color-neutral-300:#4a4844;--color-neutral-400:#6b6862;' +
+      '--color-neutral-700:#cfccc6;--color-neutral-800:#e5e3df;--color-neutral-900:#ffffff;' +
+      '--color-accent-100:#4a3f8a;--color-accent-300:#5b4fa8;' +
+      '--color-section-bg:#efece6;';
+    const themeWrapperStyle = 'position:relative;z-index:2;';
+    const lang = this.state.lang;
+    const t = TRANSLATIONS[lang];
+    const langs = Object.keys(TRANSLATIONS).map(code => ({
+      label: LANG_META[code].label,
+      flag: LANG_META[code].flag,
+      active: code === lang,
+      onClick: () => this.setState({ lang: code, langMenuOpen: false })
+    }));
+    const langMenuStyle = 'position:absolute;top:calc(100% + 8px);right:0;min-width:180px;background:var(--color-neutral-900);border:1px solid var(--color-neutral-700);border-radius:var(--radius-md,8px);box-shadow:var(--shadow-md);padding:6px;display:flex;flex-direction:column;gap:2px;z-index:20;transform-origin:top right;' +
+      'opacity:' + (menuOpen ? 1 : 0) + ';' +
+      'transform:scale(' + (menuOpen ? 1 : 0.85) + ') translateY(' + (menuOpen ? 0 : -6) + 'px);' +
+      'pointer-events:' + (menuOpen ? 'auto' : 'none') + ';' +
+      'transition:' + (menuOpen ? 'opacity .22s ease, transform .3s cubic-bezier(.34,1.56,.64,1)' : 'opacity .15s ease, transform .15s ease') + ';';
+    const faqItems = t.faq.items.map((item, i) => {
+      const open = this.state.faqOpen === i;
+      return {
+        q: item.q,
+        a: item.a,
+        onClick: () => this.setState(s => ({ faqOpen: s.faqOpen === i ? null : i })),
+        cardBg: open ? 'var(--color-neutral-900)' : 'transparent',
+        iconStyle: 'display:flex;flex-shrink:0;transition:transform .3s ease;transform:rotate(' + (open ? 45 : 0) + 'deg);',
+        plusVStyle: 'opacity:' + (open ? 0 : 1) + ';transition:opacity .2s ease;',
+        panelStyle: 'overflow:hidden;max-height:' + (open ? '220px' : '0px') + ';opacity:' + (open ? 1 : 0) + ';transition:max-height .35s ease, opacity .3s ease;'
+      };
+    });
+    const testimonialCards = TESTIMONIALS_RAW.map((item, i) => ({
+      name: item.name,
+      quote: item.quote,
+      slotId: item.slotId,
+      imgSrc: 'images/' + item.slotId + '.webp',
+      loc: t.loc[item.locKey],
+      floatDelay: (i * 0.6) + 's'
+    }));
+    const testimonialCardsLoop = testimonialCards.concat(testimonialCards.map(c => Object.assign({}, c, { slotId: c.slotId + '-dup' })));
+    return {
+      t,
+      langs,
+      testimonialCards,
+      testimonialCardsLoop,
+      faqItems,
+      heroSymbols,
+      currentLangFlag: LANG_META[lang].flag,
+      currentLangLabel: LANG_META[lang].label,
+      langMenuStyle,
+      themeWrapperStyle,
+      themeIcon: dark ? '\u2600' : '\u263D',
+      themeLabel: dark ? 'Light mode' : 'Dark mode',
+      themeIconStyle: 'font-size:16px;color:var(--color-text);line-height:1;',
+      onToggleDarkMode: () => this.setState(s => ({ darkMode: !s.darkMode })),
+      pageFadeStyle: themeVars + 'background:var(--color-bg);color:var(--color-text);font-family:var(--font-body);min-height:100vh;position:relative;opacity:' + (this.state.fading ? 0 : 1) + ';transition:opacity .35s ease, background .3s ease, color .3s ease;',
+      onNavHome: (e) => { e.preventDefault(); this.navigateTo('home'); },
+      onNavMethod: (e) => { e.preventDefault(); this.navigateTo('problem'); },
+      onNavServices: (e) => { e.preventDefault(); this.navigateTo('offer'); },
+      onNavAbout: (e) => { e.preventDefault(); this.navigateTo('about'); },
+      onToggleMobileMenu: () => this.setState(s => ({ mobileMenuOpen: !s.mobileMenuOpen })),
+      onNavHomeMobile: (e) => { e.preventDefault(); this.setState({ mobileMenuOpen: false }); this.navigateTo('home'); },
+      onNavMethodMobile: (e) => { e.preventDefault(); this.setState({ mobileMenuOpen: false }); this.navigateTo('problem'); },
+      onNavServicesMobile: (e) => { e.preventDefault(); this.setState({ mobileMenuOpen: false }); this.navigateTo('offer'); },
+      onNavAboutMobile: (e) => { e.preventDefault(); this.setState({ mobileMenuOpen: false }); this.navigateTo('about'); },
+      mobileMenuStyle: 'display:flex;flex-direction:column;position:sticky;top:64px;background:var(--color-bg);border-bottom:1px solid var(--color-neutral-800);padding:' + (this.state.mobileMenuOpen ? '8px 20px 20px' : '0 20px') + ';max-height:' + (this.state.mobileMenuOpen ? '400px' : '0px') + ';overflow:hidden;opacity:' + (this.state.mobileMenuOpen ? 1 : 0) + ';transition:max-height .3s ease, opacity .25s ease, padding .3s ease;z-index:9;',
+      logoGlyph: LOGO_GLYPHS[this.state.logoIdx],
+      logoStyle: 'font-family:var(--font-heading);font-size:14px;font-weight:600;color:#241705;opacity:' + (this.state.logoVisible ? 1 : 0) + ';transition:opacity .4s ease;',
+      bgSymbols: BG_SYMBOLS,
+      fadeSymbols: FADE_SYMBOLS,
+      onToggleLangMenu: () => this.setState(s => ({ langMenuOpen: !s.langMenuOpen })),
+      onHeroHoverStart: () => this.setState({ heroHover: true }),
+      onHeroHoverEnd: () => this.setState({ heroHover: false }),
+      ctaHref: 'https://forms.gle/8E5kRMpueosQrWRL8'
+    };
+  }
+}
+
+</script>
+</body>
+</html>
