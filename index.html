@@ -2,15 +2,15 @@
 <html>
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<script src="./support.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script src="assets/support.js"></script>
 <template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140"><rect width="200" height="140" fill="#161826"/><circle cx="60" cy="70" r="26" fill="#f6d576"/><text x="60" y="79" font-size="28" text-anchor="middle" fill="#241705" font-family="sans-serif">7</text><text x="120" y="76" font-size="18" fill="#e9e9ed" font-family="sans-serif">Руми</text></svg></template>
 </head>
 <body>
 <x-dc>
 <helmet>
-  <link rel="stylesheet" href="_ds/nocturne-41136174-fb9f-48f8-ac09-f86cfb60644e/styles.css">
-  <script src="_ds/nocturne-41136174-fb9f-48f8-ac09-f86cfb60644e/_ds_bundle.js"></script>
+  <link rel="stylesheet" href="assets/ds/styles.css">
+  <script src="assets/ds/_ds_bundle.js"></script>
   <style>
     body { margin: 0; background: var(--color-bg); }
     a { color: var(--color-accent-300); text-decoration: none; }
@@ -32,8 +32,8 @@
     }
     .rml-pulse-btn { animation: rml-pulse-glow 2.2s ease-in-out infinite; }
     @keyframes rml-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
-    .rml-img-float { animation: rml-float 4.5s ease-in-out infinite; box-shadow: 0 0 50px 12px rgba(246,213,118,0.28), 0 0 90px 24px rgba(201,146,47,0.16); }
-    .rml-avatar-float { animation: rml-float 3.6s ease-in-out infinite; box-shadow: 0 0 18px 5px rgba(246,213,118,0.4); border-radius: 50%; }
+    .rml-img-float { animation: rml-float 4.5s ease-in-out infinite; box-shadow: 0 0 50px 12px rgba(168,109,246,0.30), 0 0 90px 24px rgba(124,58,237,0.18); }
+    .rml-avatar-float { animation: rml-float 3.6s ease-in-out infinite; box-shadow: 0 0 18px 5px rgba(168,109,246,0.45); border-radius: 50%; }
     @keyframes rml-marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
     .rml-marquee-track { animation: rml-marquee 42s linear infinite; }
     .rml-marquee:hover .rml-marquee-track { animation-play-state: paused; }
@@ -60,13 +60,18 @@
       .rml-testi-card { width: 260px !important; }
       .rml-guarantee-card, .rml-cta-image-card { padding: 24px 20px !important; }
       .rml-brand-text { font-size: 15px !important; }
+      footer a { min-height: 44px; display: inline-flex; align-items: center; }
+    }
+    @supports (padding: max(0px)) {
+      .rml-nav-bar { padding-left: max(16px, env(safe-area-inset-left)) !important; padding-right: max(16px, env(safe-area-inset-right)) !important; }
+      body { padding-bottom: env(safe-area-inset-bottom); }
     }
     @media (max-width: 380px) {
       .rml-hero-title { font-size: 27px !important; }
     }
   </style>
 </helmet>
-<div style="width:0;height:0;overflow:hidden;position:absolute;"><x-import component-from-global-scope="image-slot" from="./image-slot.js" hint-size="1px,1px"></x-import></div>
+<div style="width:0;height:0;overflow:hidden;position:absolute;"><x-import component-from-global-scope="image-slot" from="assets/image-slot.js" hint-size="1px,1px"></x-import></div>
 
 <div style="{{ pageFadeStyle }}">
 
@@ -95,36 +100,36 @@
       <a href="#about" onClick="{{ onNavAbout }}" style="font-size:14px;color:var(--color-neutral-300);padding:8px 16px;border-radius:999px;transition:background .2s ease,color .2s ease;" style-hover="background:color-mix(in oklab, var(--color-accent) 16%, transparent);color:var(--color-text);">{{ t.nav.about }}</a>
     </div>
     <div style="display:flex;align-items:center;gap:14px;">
-      <button onClick="{{ onToggleDarkMode }}" style="display:flex;align-items:center;justify-content:center;width:38px;height:38px;flex-shrink:0;border:1px solid var(--color-neutral-700);background:transparent;border-radius:999px;cursor:pointer;transition:border-color .2s ease;" style-hover="border-color:var(--color-accent-500);">
+      <button onClick="{{ onToggleDarkMode }}" style="display:flex;align-items:center;justify-content:center;width:44px;height:44px;flex-shrink:0;border:1px solid var(--color-neutral-700);background:transparent;border-radius:999px;cursor:pointer;transition:border-color .2s ease;-webkit-tap-highlight-color:transparent;" style-hover="border-color:var(--color-accent-500);">
         <span style="{{ themeIconStyle }}">{{ themeIcon }}</span>
       </button>
       <div style="position:relative;">
-        <button class="rml-lang-btn-main" onClick="{{ onToggleLangMenu }}" style="display:flex;align-items:center;gap:8px;border:1px solid var(--color-neutral-700);background:color-mix(in oklab, var(--color-neutral-900) 60%, transparent);color:var(--color-text);font-family:var(--font-body);font-size:14px;padding:8px 14px;border-radius:999px;cursor:pointer;transition:border-color .2s ease, box-shadow .2s ease;" style-hover="border-color:var(--color-accent-500);box-shadow:0 0 0 3px color-mix(in oklab, var(--color-accent) 18%, transparent);">
+        <button class="rml-lang-btn-main" onClick="{{ onToggleLangMenu }}" style="display:flex;align-items:center;gap:8px;min-height:44px;border:1px solid var(--color-neutral-700);background:color-mix(in oklab, var(--color-neutral-900) 60%, transparent);color:var(--color-text);font-family:var(--font-body);font-size:14px;padding:8px 14px;border-radius:999px;cursor:pointer;transition:border-color .2s ease, box-shadow .2s ease;-webkit-tap-highlight-color:transparent;" style-hover="border-color:var(--color-accent-500);box-shadow:0 0 0 3px color-mix(in oklab, var(--color-accent) 18%, transparent);">
           <span>{{ currentLangFlag }}</span>
           <span class="rml-lang-label">{{ currentLangLabel }}</span>
           <span style="font-size:10px;color:var(--color-neutral-400);">▾</span>
         </button>
         <div style="{{ langMenuStyle }}">
           <sc-for list="{{ langs }}" as="lg" hint-placeholder-count="4">
-            <button onClick="{{ lg.onClick }}" data-active="{{ lg.active }}" style="display:flex;align-items:center;gap:10px;width:100%;border:none;background:transparent;color:var(--color-neutral-200);font-family:var(--font-body);font-size:14px;padding:10px 14px;cursor:pointer;text-align:left;border-radius:var(--radius-sm,6px);">
+            <button onClick="{{ lg.onClick }}" data-active="{{ lg.active }}" style="display:flex;align-items:center;gap:10px;width:100%;min-height:44px;border:none;background:transparent;color:var(--color-neutral-200);font-family:var(--font-body);font-size:14px;padding:10px 14px;cursor:pointer;text-align:left;border-radius:var(--radius-sm,6px);-webkit-tap-highlight-color:transparent;">
             <span style="font-size:18px;">{{ lg.flag }}</span><span>{{ lg.label }}</span>
             </button>
           </sc-for>
         </div>
       </div>
       <a href="{{ ctaHref }}" target="_blank" rel="noopener" class="rml-hide-mobile" style="display:inline-block;padding:9px 20px;border-radius:999px;background:linear-gradient(135deg,#f6d576,#c9922f);color:#241705;font-family:var(--font-heading);font-weight:600;font-size:14px;box-shadow:0 0 14px 2px rgba(246,213,118,0.4);">{{ t.ctaNav }}</a>
-      <button class="rml-hamburger" onClick="{{ onToggleMobileMenu }}" style="align-items:center;justify-content:center;width:38px;height:38px;border:1px solid var(--color-neutral-700);border-radius:var(--radius-sm,6px);background:transparent;cursor:pointer;">
+      <button class="rml-hamburger" onClick="{{ onToggleMobileMenu }}" style="align-items:center;justify-content:center;width:44px;height:44px;border:1px solid var(--color-neutral-700);border-radius:var(--radius-sm,6px);background:transparent;cursor:pointer;-webkit-tap-highlight-color:transparent;">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 6H20" stroke="var(--color-text)" stroke-width="2" stroke-linecap="round"></path><path d="M4 12H20" stroke="var(--color-text)" stroke-width="2" stroke-linecap="round"></path><path d="M4 18H20" stroke="var(--color-text)" stroke-width="2" stroke-linecap="round"></path></svg>
       </button>
     </div>
   </nav>
 
   <div style="{{ mobileMenuStyle }}">
-    <button onClick="{{ onToggleDarkMode }}" style="display:flex;align-items:center;gap:8px;background:transparent;border:none;color:var(--color-neutral-200);font-size:15px;padding:12px 4px;border-bottom:1px solid var(--color-neutral-800);text-align:left;cursor:pointer;"><span style="{{ themeIconStyle }}">{{ themeIcon }}</span> {{ themeLabel }}</button>
-    <a href="#home" onClick="{{ onNavHomeMobile }}" style="font-size:16px;color:var(--color-neutral-200);padding:12px 4px;border-bottom:1px solid var(--color-neutral-800);">{{ t.nav.home }}</a>
-    <a href="#problem" onClick="{{ onNavMethodMobile }}" style="font-size:16px;color:var(--color-neutral-200);padding:12px 4px;border-bottom:1px solid var(--color-neutral-800);">{{ t.nav.method }}</a>
-    <a href="#offer" onClick="{{ onNavServicesMobile }}" style="font-size:16px;color:var(--color-neutral-200);padding:12px 4px;border-bottom:1px solid var(--color-neutral-800);">{{ t.nav.services }}</a>
-    <a href="#about" onClick="{{ onNavAboutMobile }}" style="font-size:16px;color:var(--color-neutral-200);padding:12px 4px;border-bottom:1px solid var(--color-neutral-800);">{{ t.nav.about }}</a>
+    <button onClick="{{ onToggleDarkMode }}" style="display:flex;align-items:center;gap:8px;min-height:44px;background:transparent;border:none;color:var(--color-neutral-200);font-size:15px;padding:12px 4px;border-bottom:1px solid var(--color-neutral-800);text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;"><span style="{{ themeIconStyle }}">{{ themeIcon }}</span> {{ themeLabel }}</button>
+    <a href="#home" onClick="{{ onNavHomeMobile }}" style="font-size:16px;color:var(--color-neutral-200);padding:12px 4px;min-height:44px;display:flex;align-items:center;border-bottom:1px solid var(--color-neutral-800);-webkit-tap-highlight-color:transparent;">{{ t.nav.home }}</a>
+    <a href="#problem" onClick="{{ onNavMethodMobile }}" style="font-size:16px;color:var(--color-neutral-200);padding:12px 4px;min-height:44px;display:flex;align-items:center;border-bottom:1px solid var(--color-neutral-800);-webkit-tap-highlight-color:transparent;">{{ t.nav.method }}</a>
+    <a href="#offer" onClick="{{ onNavServicesMobile }}" style="font-size:16px;color:var(--color-neutral-200);padding:12px 4px;min-height:44px;display:flex;align-items:center;border-bottom:1px solid var(--color-neutral-800);-webkit-tap-highlight-color:transparent;">{{ t.nav.services }}</a>
+    <a href="#about" onClick="{{ onNavAboutMobile }}" style="font-size:16px;color:var(--color-neutral-200);padding:12px 4px;min-height:44px;display:flex;align-items:center;border-bottom:1px solid var(--color-neutral-800);-webkit-tap-highlight-color:transparent;">{{ t.nav.about }}</a>
     <a href="{{ ctaHref }}" target="_blank" rel="noopener" style="display:block;text-align:center;margin-top:16px;padding:14px;border-radius:999px;background:linear-gradient(135deg,#f6d576,#c9922f);color:#241705;font-family:var(--font-heading);font-weight:600;font-size:15px;">{{ t.ctaNav }}</a>
   </div>
 
@@ -144,7 +149,7 @@
       </div>
       <div style="flex:0.9;min-width:280px;position:relative;">
         <div class="rml-img-float" style="border-radius:12px;">
-          <image-slot id="hero-photo" shape="rounded" radius="12" class="rml-img-slot" placeholder="ФОТОГРАФИЯ - Руми / хиро визуал" src="images/hero-photo.webp" style="width:100%;height:340px;"></image-slot>
+          <image-slot id="hero-photo" shape="rounded" radius="12" class="rml-img-slot" placeholder="ФОТОГРАФИЯ - Руми / хиро визуал" src="assets/images/hero-photo.webp" style="width:100%;height:340px;"></image-slot>
         </div>
         <div class="rml-hero-badge" style="position:absolute;left:-16px;bottom:-20px;background:var(--color-neutral-900);border:1px solid var(--color-neutral-700);border-radius:var(--radius-md,8px);padding:14px 20px;box-shadow:var(--shadow-md);z-index:2;">
           <div style="font-family:var(--font-heading);font-size:22px;font-weight:600;color:#f6d576;">20+</div>
@@ -162,7 +167,7 @@
         <p class="rml-p" style="margin:0;">{{ t.problem.p2 }}</p>
       </div>
       <div class="rml-img-float" style="flex:0.7;min-width:240px;border-radius:12px;">
-        <image-slot id="problem-photo" shape="rounded" radius="12" class="rml-img-slot" placeholder="ФОТОГРАФИЯ/ИЛЮСТРАЦИЯ - усещане за objустрация" src="images/problem-photo.webp" style="width:100%;height:260px;"></image-slot>
+        <image-slot id="problem-photo" shape="rounded" radius="12" class="rml-img-slot" placeholder="ФОТОГРАФИЯ/ИЛЮСТРАЦИЯ - усещане за objустрация" src="assets/images/problem-photo.webp" style="width:100%;height:260px;"></image-slot>
       </div>
     </div>
   </section>
@@ -170,7 +175,7 @@
   <section class="rml-section" style="max-width:1400px;margin:0 auto;padding:96px 40px;border-top:1px solid var(--color-neutral-800);">
     <div class="rml-stack" style="display:flex;gap:48px;align-items:flex-start;">
       <div class="rml-img-float" style="flex:0.7;min-width:240px;order:1;border-radius:12px;">
-        <image-slot id="solution-photo" shape="rounded" radius="12" class="rml-img-slot" placeholder="ФОТОГРАФИЯ - сесия / калкулация на код" src="images/solution-photo.webp" style="width:100%;height:260px;"></image-slot>
+        <image-slot id="solution-photo" shape="rounded" radius="12" class="rml-img-slot" placeholder="ФОТОГРАФИЯ - сесия / калкулация на код" src="assets/images/solution-photo.webp" style="width:100%;height:260px;"></image-slot>
       </div>
       <div style="flex:1;order:2;">
         <h2 style="font-family:var(--font-heading);font-weight:500;font-size:32px;margin:0 0 24px;">{{ t.solution.title }}</h2>
@@ -182,7 +187,7 @@
   <section id="about" class="rml-section" style="max-width:1400px;margin:0 auto;padding:96px 40px;border-top:1px solid var(--color-neutral-800);">
     <div class="rml-stack" style="display:flex;gap:48px;align-items:center;">
       <div class="rml-img-float" style="flex:0.8;min-width:220px;border-radius:12px;">
-        <image-slot id="rumy-photo" shape="rounded" radius="12" class="rml-img-slot" placeholder="ФОТОГРАФИЯ - портрет на Руми Стефанова" src="images/rumy-photo.webp" style="width:100%;height:320px;"></image-slot>
+        <image-slot id="rumy-photo" shape="rounded" radius="12" class="rml-img-slot" placeholder="ФОТОГРАФИЯ - портрет на Руми Стефанова" src="assets/images/rumy-photo.webp" style="width:100%;height:320px;"></image-slot>
       </div>
       <div style="flex:1.2;">
         <h2 style="font-family:var(--font-heading);font-weight:500;font-size:32px;margin:0 0 20px;">{{ t.credibility.title }}</h2>
@@ -649,6 +654,82 @@ const TRANSLATIONS = {
     ps: 'П.С. Пакет личне консултације и мини-курса кошта 49 €, са гаранцијом повраћаја новца у року од 14 дана. Резервиши своје место сада преко дугмета изнад.',
     footer: { contact: 'Контакт', rights: 'Сва права задржана.', privacy: 'Политика приватности', terms: 'Услови', refund: 'Политика повраћаја' },
     loc: { sweden: 'Шведска', digital: 'дигитални креатор', clinic: 'директорка клинике лепоте и здравља' }
+  },
+  es: {
+    nav: { home: 'Inicio', method: 'Método', services: 'Servicios', about: 'Sobre mí' },
+    ctaNav: 'Reservar sesión',
+    hero: {
+      title: 'Tu fecha de nacimiento ya sabe hacia dónde ir. Solo falta que la leas.',
+      sub: 'Una lectura personal con el método Código de la Personalidad - dirección en tu carrera, relaciones y dinero, con claridad en vez de adivinanzas.',
+      cta: 'Descubre tu fecha de nacimiento'
+    },
+    problem: {
+      title: '¿Te suena familiar?',
+      p1: 'Cambias de dirección, pruebas cosas distintas, pero la sensación de caminar tu propio camino nunca termina de llegar. En las relaciones repites el mismo patrón - personas distintas, el mismo resultado. Ante una decisión importante sobre dinero o carrera, dudas, porque no sabes qué es correcto para ti en concreto, no para la gente en general.',
+      p2: 'Escuchas consejos de todas partes. Horóscopos, tests, artículos. Nada de eso está hecho a partir de tu fecha de nacimiento y tu nombre real. Por eso la niebla se queda.'
+    },
+    solution: {
+      title: 'El Código de la Personalidad revela tu Arquitectura Esencial',
+      body: 'Combinando los números de tu fecha de nacimiento con las letras de tu nombre, leo la estructura con la que naciste. No consejos generales, sino tu mapa concreto: hacia dónde apunta realmente tu potencial, qué patrón se repite en tus relaciones y qué períodos traen crecimiento.'
+    },
+    credibility: {
+      title: 'Por qué confiar esto en mí',
+      body: 'Soy Rumy Stefanova. Llevo más de 20 años trabajando con los números como lenguaje del mundo interior, y desde 2024 sumé la psicología digital al método. El Código de la Personalidad es mi enfoque propio, que combina numerología, psicología y estrategias de desarrollo personal - construido y probado con personas reales, no solo en teoría.',
+      quote: '"Los números no predicen. Revelan."'
+    },
+    benefits: {
+      eyebrow: 'Resultados',
+      title: 'Qué obtienes en concreto',
+      items: [
+        'Ves hacia dónde apunta realmente tu potencial - no solo el nombre de tu puesto.',
+        'Entiendes el patrón que se repite en tus relaciones y qué cambiar en él.',
+        'Reconoces los talentos con los que naciste, pero que aún no usas del todo.',
+        'Sabes qué períodos traen crecimiento y cuáles piden paciencia - y dejas de correr contra la corriente.',
+        'Tomas decisiones de dinero y carrera con más confianza, porque sabes qué te va bien de verdad.',
+        'Bono oculto: entiendes por qué ciertas personas o situaciones te agotan - y dejas de culparte por ello.'
+      ]
+    },
+    calcCta: 'Descubre tu código',
+    proof: { title: 'Lo que dicen los clientes' },
+    offer: {
+      title: 'Qué incluye el paquete de 49 €',
+      body: 'El paquete incluye la consulta personal Tu Arquitectura Esencial - una lectura profunda de tu fecha de nacimiento y nombre - más el mini-curso que te ayuda a aplicar los resultados en la vida real, no solo a leerlos y olvidarlos.',
+      bullets: [
+        'Lectura personal de tu fecha de nacimiento y nombre',
+        'Tu código explicado en una conversación en vivo',
+        'Mini-curso para aplicar los resultados en 5 áreas clave'
+      ],
+      price: '49 €',
+      priceNote: 'Pago único, sin suscripción.',
+      cta: 'Reserva tu lugar'
+    },
+    faq: {
+      title: 'Preguntas frecuentes',
+      items: [
+        { q: '¿Qué es la psicología digital?', a: 'Una mirada moderna a los patrones de comportamiento, que combino con la numerología clásica en el método Código de la Personalidad.' },
+        { q: '¿Qué necesitas de mí para la consulta?', a: 'Solo tu fecha de nacimiento y tu nombre completo. Todo lo demás lo preparo yo antes de la sesión.' },
+        { q: '¿Puedo grabar la sesión?', a: 'Sí, solo avísame de antemano si quieres grabarla.' },
+        { q: '¿Es suficiente la calculadora gratuita?', a: 'La calculadora da primeras pistas. La consulta personal va a fondo y está hecha específicamente para ti.' },
+        { q: '¿Ofrecen reembolsos?', a: 'Sí, dentro de los 14 días posteriores a la consulta, si sientes que no te dio claridad.' },
+        { q: '¿Puedo aprender esto de forma profesional?', a: 'El mini-curso es para uso personal. Para formación profesional, escríbeme directamente por correo.' }
+      ]
+    },
+    guarantee: {
+      title: 'Garantía',
+      body: 'Si dentro de los 14 días posteriores a tu consulta sientes que la lectura no te dio claridad, te devuelvo el dinero. Solo escríbeme por correo, sin preguntas.'
+    },
+    ctaBlock: {
+      title: 'Siguiente paso',
+      body: 'Reserva tu horario a través del formulario de abajo. Recibirás un correo de confirmación y un breve cuestionario sobre tu fecha de nacimiento y nombre antes de la sesión.',
+      button: 'Reserva tu consulta'
+    },
+    warning: {
+      title: 'Si lo pospones',
+      body: 'En seis meses seguirás leyendo publicaciones al azar sobre signos y coincidencias en vez de tener un mapa claro. Seguirás tomando las mismas decisiones por intuición, no por entender tu propia estructura.'
+    },
+    ps: 'P.D. El paquete de consulta personal + mini-curso cuesta 49 €, con garantía de devolución de 14 días. Reserva tu lugar ahora con el botón de arriba.',
+    footer: { contact: 'Contacto', rights: 'Todos los derechos reservados.', privacy: 'Política de privacidad', terms: 'Términos', refund: 'Política de reembolso' },
+    loc: { sweden: 'Suecia', digital: 'creador digital', clinic: 'directora de clínica de belleza y salud' }
   }
 };
 
@@ -665,7 +746,8 @@ const LANG_META = {
   bg: { label: 'Български', flag: '\u{1F1E7}\u{1F1EC}' },
   en: { label: 'English', flag: '\u{1F1EC}\u{1F1E7}' },
   ru: { label: '\u0420\u0443\u0441\u0441\u043a\u0438\u0439', flag: '\u{1F1F7}\u{1F1FA}' },
-  sr: { label: '\u0421\u0440\u043f\u0441\u043a\u0438', flag: '\u{1F1F7}\u{1F1F8}' }
+  sr: { label: '\u0421\u0440\u043f\u0441\u043a\u0438', flag: '\u{1F1F7}\u{1F1F8}' },
+  es: { label: 'Español', flag: '\u{1F1EA}\u{1F1F8}' }
 };
 
 const HERO_SYMBOLS = [
@@ -787,7 +869,7 @@ class Component extends DCLogic {
       name: item.name,
       quote: item.quote,
       slotId: item.slotId,
-      imgSrc: 'images/' + item.slotId + '.webp',
+      imgSrc: 'assets/images/' + item.slotId + '.webp',
       loc: t.loc[item.locKey],
       floatDelay: (i * 0.6) + 's'
     }));
